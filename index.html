@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>지금 상영 중인 영화 - Myflix</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="logo">My<span>flix</span></div>
+    <nav class="nav">
+      <span class="nav-item active">현재 상영작</span>
+    </nav>
+  </header>
+
+  <main class="main">
+    <section class="section">
+      <h1 class="section-title">현재 상영 중인 영화</h1>
+      <p class="section-subtitle">TMDB 실시간 데이터 기반</p>
+
+      <div id="movie-grid" class="movie-grid">
+        <!-- JS로 영화 카드가 여기에 추가됩니다 -->
+      </div>
+
+      <div id="loading" class="status status-loading">불러오는 중...</div>
+      <div id="error" class="status status-error" hidden>데이터를 불러오는 중 오류가 발생했습니다.</div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>데이터 제공: <a href="https://www.themoviedb.org/" target="_blank" rel="noreferrer">TMDB</a></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
